@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/git-allowlist.json",
+  "autoCommitAuthorized": true,
+  "alwaysConfirmBeforeCommit": true,
+  "autoPushToGitHub": false,
+  "defaultBranch": "main",
+  "allowedPaths": [
+    "repo-brain/**",
+    "README.md",
+    "docs/**"
+  ],
+  "blockedPatterns": [
+    "**/.env*",
+    "**/*.pem",
+    "**/*.key",
+    "**/key.json",
+    "**/credentials*.json",
+    "**/node_modules/**",
+    "**/backend/uploads/*"
+  ]
+}
