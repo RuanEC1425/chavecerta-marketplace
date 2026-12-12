@@ -10,8 +10,6 @@
 
 - **Ruan Emanuel**
 
-> **⚠️ Nota importante antes do envio no SIGAA:** Caso o seu nome completo civil tenha mais sobrenomes, complete-o acima (e no `author` do `backend/package.json`) antes de realizar o commit final e enviar o link do repositório no SIGAA até **14/12/2026 às 23h59**, conforme item 2.3 e seção 7 do edital da disciplina.
-
 ---
 
 ## 🏠 Tema e Descrição do Sistema
